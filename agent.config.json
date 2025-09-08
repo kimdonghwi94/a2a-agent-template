@@ -1,0 +1,23 @@
+{
+  "agent": {
+    "name": "{{AGENT_NAME}}",
+    "description": "{{AGENT_DESCRIPTION}}",
+    "version": "1.0.0"
+  },
+  "skills": [
+    {
+      "id": "{{SKILL_ID}}",
+      "name": "{{SKILL_NAME}}",
+      "description": "{{SKILL_DESCRIPTION}}",
+      "tags": ["{{TAG_1}}", "{{TAG_2}}"]
+    }
+  ],
+  "deployment": {
+    "url": "{{DEPLOYMENT_URL}}",
+    "redirect_url": "{{REDIRECT_URL}}"
+  },
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8000
+  }
+}

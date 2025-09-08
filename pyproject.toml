@@ -1,0 +1,52 @@
+[project]
+name = "a2a-agent-template"
+version = "1.0.0"
+description = "Template for creating A2A protocol-based AI agents"
+authors = [
+    {name = "Kim Donghwi", email = "dev@example.com"}
+]
+requires-python = ">=3.9"
+dependencies = [
+    # A2A Protocol
+    "a2a-sdk[http-server]>=0.3.0",
+    # AI/LLM Integration  
+    "google-genai>=1.32.0",
+    # Web Server
+    "uvicorn>=0.34.2",
+    "starlette>=0.36.0",
+    # HTTP Client
+    "aiohttp>=3.9.0", 
+    # Configuration
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0", 
+    "black>=24.0.0",
+    "ruff>=0.1.0",
+]
+
+[project.scripts]
+agent = "src.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+    "black>=24.0.0",
+    "ruff>=0.1.0",
+]
+
+[tool.black]
+line-length = 88
+target-version = ['py39']
+
+[tool.ruff]
+line-length = 88
+target-version = "py39"
